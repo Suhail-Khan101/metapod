@@ -42,3 +42,7 @@ data "aws_eks_cluster" "cluster" {
 data "aws_eks_cluster_auth" "cluster" {
   name = module.eks.cluster_id
 }
+
+locals {
+  cluster_name = "sam-eks-cluster"
+}
